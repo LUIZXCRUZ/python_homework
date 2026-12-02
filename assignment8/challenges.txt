@@ -1,0 +1,16 @@
+Challenges Faced During this Assignment 
+
+One challenge I faced was understanding how to use CSS 
+selectors to find the correct HTML elements when scraping book information. 
+I intially was confused about the book's star rating classs with 
+the class representing the entire book. I resolved this issues by inspecting 
+the HTML structure and correcting my selectors. 
+
+Another challenge was extracting the OWASP Top 10 security risks. 
+My first XPath expression returned 0 results, and another 30 links, 
+including duplicated. I resolved this by adjusting the XPath expression 
+and using a Python set to keep track of unique URLs. I also filtered 
+the results to include only the 10 security risks with valid titles. 
+
+These challenges helped me better understand how Selenium locates HTML elements and 
+how to troubleshoot web scraping programs. 

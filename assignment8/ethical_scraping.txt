@@ -1,0 +1,13 @@
+Task 5: Ethical Web Scraping 
+
+1. Which sections of Wikipedia are restricted from crawling?
+
+- For the DOC crawler, Wikipedia restricts it with Disallow: /. 
+
+2. Are there specific rules for certain user agents?
+
+- There is certain restrictions such as the DOC crawler which is instructed not to crawl the website, while the Zao crawler has an empty Disallow rule which means no paths are restricted by the rule.
+
+3. Why do websites use robots.txt 
+
+Websites use robot.txt to communicate which parts of their website automated crawlers should avoid. This helps manage  trafic, reduce unncessary server load, and encourage responsible and ethical web scraping. 
